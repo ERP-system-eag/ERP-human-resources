@@ -47,6 +47,7 @@ INSTALLED_APPS = [
     'apps.users',
     'apps.employee',
     'apps.attendance',
+    'apps.Messages',
 
     # add cors
     'corsheaders',

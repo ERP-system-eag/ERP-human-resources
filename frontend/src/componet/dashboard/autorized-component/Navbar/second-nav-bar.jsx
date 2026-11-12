@@ -17,6 +17,7 @@ function MainNav() {
           <button
             type="button"
             class="border-1 border-success border-opacity-50 p-2 rounded-circle position-relative"
+            //
           >
             <p className="text-green-700 m-0">
               <Icons.message />
