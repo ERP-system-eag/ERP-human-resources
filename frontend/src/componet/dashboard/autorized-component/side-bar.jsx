@@ -28,6 +28,7 @@ function Sidebar({
     Attendance: <Icons.attendance />,
     Payroll: <Icons.payrol />,
     "Employer List": <Icons.employee_list />,
+    Announcement: <Icons.announcement />,
   };
 
   return (
@@ -71,6 +72,7 @@ function Sidebar({
           "Attendance",
           "Payroll",
           "Employer List",
+          "Announcement",
         ]
           .filter(
             (item) =>

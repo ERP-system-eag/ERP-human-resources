@@ -21,6 +21,7 @@ import { IoTimeOutline } from "react-icons/io5";
 
 import { ImShrink2 } from "react-icons/im";
 import { RiExpandDiagonal2Fill } from "react-icons/ri";
+import { FaBell } from "react-icons/fa";
 
 export const Icons = {
   right_arrow: FaArrowRight,
@@ -43,6 +44,7 @@ export const Icons = {
   employee_list: FaThList,
   shrink: ImShrink2,
   expand: RiExpandDiagonal2Fill,
+  announcement: FaBell,
 
   // attendance
   attendance: FaPager,

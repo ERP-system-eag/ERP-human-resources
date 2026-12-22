@@ -4,6 +4,7 @@ import Attendance from "../../Attendance/attendance";
 import Profile from "../../profile/Profile";
 import Employee_List from "../../employee-list/employee-list";
 import { Icons } from "../../../assets/Icons/icons";
+import Anncouncement from "../../announcement/announcement";
 
 function Mainbody({
   employee,
@@ -73,6 +74,7 @@ function Mainbody({
             employeeListVersion={employeeListVersion}
           />
         )}
+        {employee === "Announcement" && <Anncouncement />}
       </section>
     </main>
   );
